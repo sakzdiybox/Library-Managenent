@@ -1,0 +1,12 @@
+2025-11-02 15:13:23,013 - INFO - Verifying Database
+2025-11-02 15:13:23,039 - INFO - Database Verified
+2025-11-02 15:13:23,039 - INFO - Starting Application
+2025-11-02 15:13:28,804 - DEBUG - STREAM b'IHDR' 16 13
+2025-11-02 15:13:28,805 - DEBUG - STREAM b'sRGB' 41 1
+2025-11-02 15:13:28,805 - DEBUG - STREAM b'gAMA' 54 4
+2025-11-02 15:13:28,806 - DEBUG - STREAM b'pHYs' 70 9
+2025-11-02 15:13:28,806 - DEBUG - STREAM b'IDAT' 91 65445
+2025-11-02 15:13:36,843 - DEBUG - Add Book Function started
+2025-11-02 15:13:36,928 - INFO - Add Book Function exited
+2025-11-02 15:13:39,002 - DEBUG - Opening Get All Staff Window
+2025-11-02 15:13:39,044 - INFO - SELECT DISTINCT t1.user_id, t1.username,  t1.email, t1.Borrow_limit, (SELECT COUNT(*) FROM transactions t2 WHERE t2.user_id = t1.user_id AND t2.return_date IS NULL) AS Books_Borrowed FROM users t1 LEFT JOIN transactions t2 ON t1.user_id = t2.user_id WHERE t1.usertype = 'Staff'
